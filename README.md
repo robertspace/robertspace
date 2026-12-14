@@ -12,7 +12,7 @@
 
 <table>
 <tr>
-<td width="55%" valign="top">
+<td width="45%" valign="top">
 
 ### About me
 
@@ -23,22 +23,20 @@ I'm an AI Engineer and full-stack developer based in Ho Chi Minh City. I love ta
 - **Free time:** shipping side projects
 - **Goal:** bring AI closer to real businesses
 
-</td>
-<td width="45%" valign="top">
-
 ### Tech stack
 
-<img src="https://skillicons.dev/icons?i=laravel,php,python,nodejs,ts,rust,go,react,vue,tailwind,postgres,mysql,mongodb,redis,docker,linux,nginx,cloudflare,githubactions&perline=5" alt="Tech stack">
+<img src="https://skillicons.dev/icons?i=laravel,php,python,nodejs,ts,rust,go,react,vue,tailwind,postgres,mysql,mongodb,redis,docker,linux,nginx,cloudflare,githubactions&perline=6" alt="Tech stack" width="100%">
+
+</td>
+<td width="55%" valign="top">
+
+### GitHub activity
+
+<img src="/github-metrics.svg" alt="GitHub metrics" width="100%">
 
 </td>
 </tr>
 </table>
-
-### GitHub activity
-
-<p align="center">
-  <img src="/github-metrics.svg" alt="GitHub metrics" width="480">
-</p>
 
 <p align="center">
   <img src="/assets/footer.svg" alt="" width="100%">
