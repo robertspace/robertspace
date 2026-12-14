@@ -34,43 +34,6 @@ I'm an AI Engineer and full-stack developer based in Ho Chi Minh City. I love ta
 </tr>
 </table>
 
-### Featured projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**[scout](https://github.com/robertspace/scout)**<br>
-Gives AI coding agents a caller tree of a function, up to the routes it affects, before they change code. CLI and MCP.<br>
-<img src="https://skillicons.dev/icons?i=rust" height="28" alt="Rust">
-
-</td>
-<td width="50%" valign="top">
-
-**[sentiment-analyze](https://github.com/robertspace/sentiment-analyze)**<br>
-Customer satisfaction model for Vietnamese conversations, scoring 1 to 5.<br>
-<img src="https://skillicons.dev/icons?i=python" height="28" alt="Python">
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[consult-score](https://github.com/robertspace/consult-score)**<br>
-Scores the quality of a customer service reply, 1 to 5.<br>
-<img src="https://skillicons.dev/icons?i=python" height="28" alt="Python">
-
-</td>
-<td width="50%" valign="top">
-
-**[yona](https://github.com/robertspace/yona)**<br>
-Unified personal inbox for all messaging channels, installable as a PWA.<br>
-<img src="https://skillicons.dev/icons?i=laravel,react,postgres" height="28" alt="Laravel, React, PostgreSQL">
-
-</td>
-</tr>
-</table>
-
 ### GitHub activity
 
 <p align="center">
