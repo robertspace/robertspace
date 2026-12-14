@@ -37,8 +37,7 @@ I'm an AI Engineer and full-stack developer based in Ho Chi Minh City. I love ta
 ### GitHub activity
 
 <p align="center">
-  <img src="/github-metrics.svg" alt="GitHub metrics" width="480"><br>
-  <img src="/metrics-achievements.svg" alt="GitHub achievements" width="420">
+  <img src="/github-metrics.svg" alt="GitHub metrics" width="480">
 </p>
 
 <p align="center">
