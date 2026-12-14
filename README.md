@@ -7,7 +7,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/robert-nnguyen"><img src="https://img.shields.io/badge/LinkedIn-robert--nnguyen-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:nplocit2001@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://img.shields.io/badge/Open%20to-AI%20Engineer%20roles-22C55E?style=for-the-badge" alt="Open to AI Engineer roles">
 </p>
 
 <table>
