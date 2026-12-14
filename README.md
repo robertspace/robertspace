@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:4F46E5&height=190&section=header&text=Robert%20Nguyen&fontSize=44&fontColor=FFFFFF&fontAlignY=36&desc=AI%20Engineer%20%26%20Full-stack%20Developer%20%C2%B7%20Ho%20Chi%20Minh%20City&descSize=18&descAlignY=58" alt="Robert Nguyen, AI Engineer and Full-stack Developer" width="100%">
+  <img src="/assets/header.svg" alt="Robert Nguyen, AI Engineer and Full-stack Developer" width="100%">
 </p>
 
 <p align="center"><b>AI Agents, RAG &amp; Agent Harness · Bringing AI into real retail and business operations</b></p>
@@ -79,5 +79,5 @@ Unified personal inbox for all messaging channels, installable as a PWA.<br>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:4F46E5&height=100&section=footer" alt="" width="100%">
+  <img src="/assets/footer.svg" alt="" width="100%">
 </p>

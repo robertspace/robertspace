@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0EA5E9"/>
+      <stop offset="1" stop-color="#4F46E5"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#g)" d="M0 0H1000V150C900 175 800 120 680 140C560 160 470 185 340 165C220 146 110 120 0 150Z"/>
+  <path fill="url(#g)" opacity="0.35" d="M0 150C120 128 230 160 350 172C480 185 580 150 700 146C820 142 900 170 1000 158V190H0Z"/>
+  <text x="500" y="78" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="700">Robert Nguyen</text>
+  <text x="500" y="114" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.92" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18">AI Engineer &amp; Full-stack Developer · Ho Chi Minh City</text>
+</svg>
